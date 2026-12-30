@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.8.2](https://github.com/Mailu/helm-charts/compare/mailu-2.8.1...mailu-2.8.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **github-release:** update release mailu/mailu ( 2024.06.82 ➔ 2024.06.84 ) ([#628](https://github.com/Mailu/helm-charts/issues/628)) ([88483ea](https://github.com/Mailu/helm-charts/commit/88483eac5751bab9462f82814a5b0c0110ceaa38))
+
 ## [2.8.1](https://github.com/Mailu/helm-charts/compare/mailu-2.8.0...mailu-2.8.1) (2026-12-24)
 
 
